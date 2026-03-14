@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Vibey Aura Sync",
+  "version": "1.0.0",
+  "description": "Quickly sync your Vibey aura from a Chrome popup.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Vibey Quick Sync"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8080/*"
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vibey Quick Sync</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="pill">VIBEY / QUICK SYNC</div>
+      <h1>Aura Glow</h1>
+      <p class="subtitle">
+        Son seçtiğin mood'u tek tıkla backend'e gönder.
+      </p>
+
+      <label class="field">
+        <span>User ID</span>
+        <input id="userId" type="number" min="1" value="1" />
+      </label>
+
+      <label class="field">
+        <span>Mood Text</span>
+        <input
+          id="moodText"
+          type="text"
+          maxlength="20"
+          placeholder="ör. Soft Chaos"
+        />
+      </label>
+
+      <label class="field">
+        <span>Aura Color (Hex)</span>
+        <input id="auraColor" type="text" value="#6366f1" />
+      </label>
+
+      <label class="checkbox">
+        <input id="isCustom" type="checkbox" checked />
+        <span>Custom Mood</span>
+      </label>
+
+      <div class="actions">
+        <button id="loginBtn" class="secondary">Save &amp; Login</button>
+        <button id="syncBtn">Quick Sync</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+  </html>
+
