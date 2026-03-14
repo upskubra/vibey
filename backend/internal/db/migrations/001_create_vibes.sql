@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS vibes (
+    id BIGSERIAL PRIMARY KEY,
+    user_id BIGINT NOT NULL,
+    mood_name VARCHAR(50) NOT NULL,
+    aura_color VARCHAR(7) NOT NULL,
+    is_custom BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
